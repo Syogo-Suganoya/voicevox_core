@@ -30,6 +30,16 @@
  * </dl>
  *
  * <dl>
+ *   <dt id="voicevox-core-crash">
+ *     <a href="#voicevox-core-crash">クラッシュ</a>
+ *   </dt>
+ *
+ *   <dd>
+ *     本ドキュメントで<b>クラッシュ</b>(_crash_)するとは、プロセスがその場で異常終了することを指す。このとき関数は呼び出し元に戻らず、C++の例外などとして捕捉することもできない。原因は標準エラー出力に出力される。
+ *   </dd>
+ * </dl>
+ *
+ * <dl>
  *   <dt id="voicevox-core-safety">
  *     <a href="#voicevox-core-safety">⚠️ Safety</a>
  *   </dt>
@@ -829,7 +839,7 @@ VoicevoxResultCode voicevox_open_jtalk_rc_analyze(const struct OpenJtalkRc *open
  *
  * 破棄対象への他スレッドでのアクセスが存在する場合、それらがすべて終わるのを待ってから破棄する。
  *
- * この関数の呼び出し後に破棄し終えた対象にアクセスすると、プロセスを異常終了する。
+ * この関数の呼び出し後に破棄し終えた対象にアクセスすると<a href="#voicevox-core-crash">クラッシュ</a>する。
  *
  * @param [in] open_jtalk 破棄対象。nullable
  *
@@ -1275,7 +1285,7 @@ VoicevoxResultCode voicevox_ensure_compatible(const char *score_json,
 /**
  * signed 16-bit little endianのPCMデータからWAV形式のバイナリを生成する。
  *
- * `pcm`がヌルならクラッシュする。
+ * `pcm`がヌルなら<a href="#voicevox-core-crash">クラッシュ</a>する。
  *
  * @param [in] pcm_length PCMデータのバイト長
  * @param [in] pcm PCMデータ。非ヌル
@@ -1362,7 +1372,7 @@ char *voicevox_voice_model_file_create_metas_json(const struct VoicevoxVoiceMode
  *
  * 破棄対象への他スレッドでのアクセスが存在する場合、それらがすべて終わるのを待ってから破棄する。
  *
- * この関数の呼び出し後に破棄し終えた対象にアクセスすると、プロセスを異常終了する。
+ * この関数の呼び出し後に破棄し終えた対象にアクセスすると<a href="#voicevox-core-crash">クラッシュ</a>する。
  *
  * @param [in] model 破棄対象。nullable
  *
@@ -1403,7 +1413,7 @@ VoicevoxResultCode voicevox_synthesizer_new(const struct VoicevoxOnnxruntime *on
  *
  * 破棄対象への他スレッドでのアクセスが存在する場合、それらがすべて終わるのを待ってから破棄する。
  *
- * この関数の呼び出し後に破棄し終えた対象にアクセスすると、プロセスを異常終了する。
+ * この関数の呼び出し後に破棄し終えた対象にアクセスすると<a href="#voicevox-core-crash">クラッシュ</a>する。
  *
  * @param [in] synthesizer 破棄対象。nullable
  *
@@ -2086,7 +2096,7 @@ VoicevoxResultCode voicevox_synthesizer_render(const struct VoicevoxSynthesizer 
  *
  * 破棄対象への他スレッドでのアクセスが存在する場合、それらがすべて終わるのを待ってから破棄する。
  *
- * この関数の呼び出し後に破棄し終えた対象にアクセスすると、プロセスを異常終了する。
+ * この関数の呼び出し後に破棄し終えた対象にアクセスすると<a href="#voicevox-core-crash">クラッシュ</a>する。
  *
  * @param [in] audio_feature 破棄対象。nullable
  *
@@ -2674,7 +2684,7 @@ VoicevoxResultCode voicevox_user_dict_save(const struct VoicevoxUserDict *user_d
  *
  * 破棄対象への他スレッドでのアクセスが存在する場合、それらがすべて終わるのを待ってから破棄する。
  *
- * この関数の呼び出し後に破棄し終えた対象にアクセスすると、プロセスを異常終了する。
+ * この関数の呼び出し後に破棄し終えた対象にアクセスすると<a href="#voicevox-core-crash">クラッシュ</a>する。
  *
  * @param [in] user_dict 破棄対象。nullable
  *

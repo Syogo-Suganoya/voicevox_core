@@ -35,6 +35,16 @@ header = """
  * </dl>
  *
  * <dl>
+ *   <dt id="voicevox-core-crash">
+ *     <a href="#voicevox-core-crash">クラッシュ</a>
+ *   </dt>
+ *
+ *   <dd>
+ *     本ドキュメントで<b>クラッシュ</b>(_crash_)するとは、プロセスがその場で異常終了することを指す。このとき関数は呼び出し元に戻らず、C++の例外などとして捕捉することもできない。原因は標準エラー出力に出力される。
+ *   </dd>
+ * </dl>
+ *
+ * <dl>
  *   <dt id="voicevox-core-safety">
  *     <a href="#voicevox-core-safety">⚠️ Safety</a>
  *   </dt>
