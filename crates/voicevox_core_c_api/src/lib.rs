@@ -466,7 +466,7 @@ pub unsafe extern "C" fn voicevox_open_jtalk_rc_analyze(
 ///
 /// 破棄対象への他スレッドでのアクセスが存在する場合、それらがすべて終わるのを待ってから破棄する。
 ///
-/// この関数の呼び出し後に破棄し終えた対象にアクセスすると、プロセスを異常終了する。
+/// この関数の呼び出し後に破棄し終えた対象にアクセスすると<a href="#voicevox-core-crash">クラッシュ</a>する。
 ///
 /// @param [in] open_jtalk 破棄対象。nullable
 ///
@@ -1048,7 +1048,7 @@ pub unsafe extern "C" fn voicevox_ensure_compatible(
 // SAFETY: voicevox_core_c_apiを構成するライブラリの中に、これと同名のシンボルは存在しない
 /// signed 16-bit little endianのPCMデータからWAV形式のバイナリを生成する。
 ///
-/// `pcm`がヌルならクラッシュする。
+/// `pcm`がヌルなら<a href="#voicevox-core-crash">クラッシュ</a>する。
 ///
 /// @param [in] pcm_length PCMデータのバイト長
 /// @param [in] pcm PCMデータ。非ヌル
@@ -1204,7 +1204,7 @@ pub extern "C" fn voicevox_voice_model_file_create_metas_json(
 ///
 /// 破棄対象への他スレッドでのアクセスが存在する場合、それらがすべて終わるのを待ってから破棄する。
 ///
-/// この関数の呼び出し後に破棄し終えた対象にアクセスすると、プロセスを異常終了する。
+/// この関数の呼び出し後に破棄し終えた対象にアクセスすると<a href="#voicevox-core-crash">クラッシュ</a>する。
 ///
 /// @param [in] model 破棄対象。nullable
 ///
@@ -1263,7 +1263,7 @@ pub unsafe extern "C" fn voicevox_synthesizer_new(
 ///
 /// 破棄対象への他スレッドでのアクセスが存在する場合、それらがすべて終わるのを待ってから破棄する。
 ///
-/// この関数の呼び出し後に破棄し終えた対象にアクセスすると、プロセスを異常終了する。
+/// この関数の呼び出し後に破棄し終えた対象にアクセスすると<a href="#voicevox-core-crash">クラッシュ</a>する。
 ///
 /// @param [in] synthesizer 破棄対象。nullable
 ///
@@ -2224,7 +2224,7 @@ pub unsafe extern "C" fn voicevox_synthesizer_render(
 ///
 /// 破棄対象への他スレッドでのアクセスが存在する場合、それらがすべて終わるのを待ってから破棄する。
 ///
-/// この関数の呼び出し後に破棄し終えた対象にアクセスすると、プロセスを異常終了する。
+/// この関数の呼び出し後に破棄し終えた対象にアクセスすると<a href="#voicevox-core-crash">クラッシュ</a>する。
 ///
 /// @param [in] audio_feature 破棄対象。nullable
 ///
@@ -3046,7 +3046,7 @@ pub unsafe extern "C" fn voicevox_user_dict_save(
 ///
 /// 破棄対象への他スレッドでのアクセスが存在する場合、それらがすべて終わるのを待ってから破棄する。
 ///
-/// この関数の呼び出し後に破棄し終えた対象にアクセスすると、プロセスを異常終了する。
+/// この関数の呼び出し後に破棄し終えた対象にアクセスすると<a href="#voicevox-core-crash">クラッシュ</a>する。
 ///
 /// @param [in] user_dict 破棄対象。nullable
 ///
